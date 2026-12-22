@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Liquid Linux için Damla ve Saatim paketlerini indir.">
+<title>Damla ve Saatim · Liquid Linux</title>
+<style>
+:root{color-scheme:dark;--su:#60ebd3;--soluk:#b7cbde;--cizgi:#28405b}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at 82% 1%,#10394b,transparent 46%),#081426;color:#f3f8ff;font:16px/1.55 system-ui,sans-serif;min-height:100vh}
+main{width:min(890px,90%);margin:auto;padding:32px 0}
+header,footer,.bas,.indir{display:flex;align-items:center}
+header{gap:10px;padding-bottom:20px;border-bottom:1px solid var(--cizgi);font-size:1.18rem;font-weight:700}
+header span{margin-left:auto;font:600 .85rem ui-monospace,monospace;letter-spacing:.06em;color:var(--su)}
+h1,h2{letter-spacing:-.038em;line-height:1.1}
+h1{margin:48px 0 14px;font-size:clamp(2.3rem,6vw,3.6rem)}
+p{max-width:62ch;color:var(--soluk);margin:0}strong{color:white}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:32px 0}
+article{display:flex;flex-direction:column;padding:clamp(18px,3.4vw,30px);border-radius:20px;border:1px solid var(--cizgi);background:linear-gradient(135deg,#142c48,#0e2037);box-shadow:0 12px 34px #02081138}
+.bas{gap:16px}.bas svg{width:68px;height:68px}.bas span{color:var(--su);font-size:.9rem;font-weight:600}
+h2{margin:4px 0 0;font-size:1.85rem}article p{margin:20px 0 26px;flex:1}
+a{color:var(--su);text-underline-offset:4px}
+.indir{padding:12px 16px;gap:10px;background:var(--su);color:#051b30;text-decoration:none;font-weight:700;border-radius:11px}
+.indir svg{height:20px;width:20px}.indir small{margin-left:auto;font-weight:500}
+.indir:hover{background:#96ffeb}
+details{min-width:0;font-size:.86rem;color:var(--soluk)}
+article details{margin-top:18px}summary{cursor:pointer}summary:hover{color:white}
+code{display:block;overflow-wrap:anywhere;padding-top:8px;max-width:100%}
+:focus-visible{outline:3px solid #ffd792;outline-offset:4px}
+footer{border-top:1px solid var(--cizgi);padding:20px 0;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer details[open]{width:100%}
+@media(max-width:660px){section{grid-template-columns:1fr}h1{margin-top:32px}main{padding-top:20px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="damla" viewBox="0 0 48 48">
+<rect width="48" height="48" rx="13" fill="#23446f"/>
+<path d="M15 16c-2 5-9 10-9 16a9 9 0 1 0 18 0c0-6-7-11-9-16" fill="#56e7ce"/>
+<path d="M26 5c-1 4-7 9-7 12a7 7 0 1 0 14 0c0-3-6-8-7-12" fill="#ffaa6a"/>
+<path d="M35 20c-2 4-8 9-8 13a8 8 0 1 0 16 0c0-4-6-9-8-13" fill="#b5a4ff"/>
+<g fill="white"><circle cx="11" cy="32" r="2.4"/><circle cx="23" cy="17" r="1.8"/><circle cx="31.8" cy="33" r="2"/></g>
+</symbol>
+<linearGradient id="kadran" x2=".6" y2="1"><stop stop-color="#75f3cf"/><stop offset="1" stop-color="#158fb4"/></linearGradient>
+<symbol id="saatim" viewBox="0 0 72 72" stroke-linecap="round" fill="none">
+<rect width="72" height="72" rx="18" fill="url(#kadran)"/><circle cx="36" cy="36" r="26" fill="#ecfcff"/>
+<path d="M36 14v3m22 19h-3M36 58v-3M14 36h3" stroke="#659eac" stroke-width="3"/>
+<path d="M36 21v15l11 7" stroke="#18375a" stroke-width="5"/><circle cx="36" cy="36" r="3" fill="#f47665"/>
+</symbol>
+<symbol id="indir" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></symbol>
+</defs></svg>
+<main>
+<header><svg width="26" height="32" viewBox="0 0 30 38" aria-hidden="true"><path fill="#56e7ce" d="M15 0C12 10 1 16 1 23a14 14 0 0 0 28 0C29 16 18 10 15 0"/><circle cx="10" cy="25" r="3" fill="white"/></svg>Liquid Linux<span>ARM64</span></header>
+<h1>Paket deposu</h1>
+<p>Bir paket indir. Liquid Linux’ta <strong>Dosya Yöneticisi</strong> ile indirdiğin <strong>.lp</strong> dosyasını aç ve <strong>Kur</strong> seçeneğini kullan.</p>
+<section aria-label="İndirilebilir paketler">
+<article>
+<div class="bas"><svg viewBox="0 0 72 72" aria-hidden="true"><use href="#damla"/></svg>
+<div><span>Oyun · 1.0</span><h2>Damla</h2></div></div>
+<p>Aynı renkteki komşu damlaları topla. 15 hamlede en yüksek puana ulaş.</p>
+<a class="indir" href="damla.lp" download><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#indir"/></svg>damla.lp indir <small>18,3 KiB</small></a>
+<details><summary>SHA-256</summary><code>ac093389425ad0240011564a05aaed6db4598e6d7d3d323771ccaeb2e61e420c</code></details>
+</article>
+<article>
+<div class="bas"><svg viewBox="0 0 72 72" aria-hidden="true"><use href="#saatim"/></svg>
+<div><span>Uygulama · 1.0</span><h2>Saatim</h2></div></div>
+<p>İstanbul saatini, tarihi ve kronometreyi tek pencerede kullan.</p>
+<a class="indir" href="saatim.lp" download><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#indir"/></svg>saatim.lp indir <small>21,7 KiB</small></a>
+<details><summary>SHA-256</summary><code>5ee6c5353adbadd6d86b35d8a5db2b6c096a10805b4ed4df2feb466bf10eb5b0</code></details>
+</article>
+</section>
+<footer><a href="katalog.tsv" download>Mağaza kataloğunu indir</a>
+<details><summary>Kataloğun SHA-256 özeti</summary><code>79cc977de9c52c23ea9725cfe25d3dc5c8841e729003efe878dd2e9762d52108</code></details></footer>
+</main>
+</body>
+</html>
+<!-- Liquid 8414c032d79b0487c01f48a6060a428eedd93eec44e9de334fa3ea177d3b4c40 79cc977de9c52c23ea9725cfe25d3dc5c8841e729003efe878dd2e9762d52108 -->
